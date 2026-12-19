@@ -1,0 +1,5 @@
+PySide6
+PyVISA
+numpy
+pyqtgraph==0.14.0
+colorama
